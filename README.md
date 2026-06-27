@@ -33,9 +33,9 @@ src/
 ### Example
 
 ```bash
-curl -X POST http://localhost:3000/api/analyze/octocat
+curl -X POST http://localhost:3000/api/analyze/iamvtyagi
 curl http://localhost:3000/api/profiles
-curl http://localhost:3000/api/profiles/octocat
+curl http://localhost:3000/api/profiles/iamvtyagi
 ```
 
 ## Database Schema
@@ -115,16 +115,16 @@ curl -X POST http://localhost:3000/api/analyze/torvalds
 curl http://localhost:3000/api/profiles
 ```
 
-## Deployment (Render)
+## Deployment (Railway)
 
 1. Push this code to a GitHub repository.
-2. Go to [render.com](https://render.com) → New → Web Service → connect your repo.
+2. Go to [railway.com](https://railway.com) → New → Web Service → connect your repo.
 3. Build command: `npm install`
 4. Start command: `npm start`
 5. Add the same environment variables from your `.env` file under
    Render's **Environment** tab (DB_HOST, DB_PORT, DB_USER, DB_PASSWORD,
    DB_NAME).
-6. Deploy. Render gives you a live URL like `https://your-app.onrender.com`.
+6. Deploy. Render gives you a live URL like `https://your-app.onrailway.com`.
 
 ## What's been tested, and what requires a live MySQL connection
 
@@ -167,5 +167,5 @@ Import these 3 requests into Postman:
 2. `GET {{base_url}}/api/profiles`
 3. `GET {{base_url}}/api/profiles/octocat`
 
-Set `base_url` as a Postman environment variable — `http://localhost:3000`
-locally, or your Render URL once deployed.
+Set `base_url` as a Postman environment variable — `http://localhost:3000` 
+locally, or your Railway URL once deployed (e.g. https://github-profile-analyzer-production-c350.up.railway.app).
